@@ -16,7 +16,7 @@
     "sec:secrets": "python ../scripts/check-secrets.py .."
   },
   "dependencies": {
-    "argon2": "0.41.1",
+    "argon2": "0.45.3",
     "better-sqlite3": "11.8.1",
     "cookie-parser": "1.4.7",
     "cors": "2.8.5",
