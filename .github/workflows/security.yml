@@ -16,7 +16,7 @@ jobs:
     name: Varredura de segredos e dependências
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - name: Verificar segredos no código
@@ -43,7 +43,7 @@ jobs:
       contents: read
       issues: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Subir aplicação
         run: |
           cp .env.example .env
