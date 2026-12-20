@@ -62,16 +62,17 @@ function verifyTotp(secret, token) {
 /* ---------------------------------------------------------
    26 — Tokens de sessão (access curto + refresh com rotação)
 --------------------------------------------------------- */
-const JWT_OPTS = { issuer: 'royal', audience: 'royal-api', algorithms: ['HS256'] };
+const JWT_CLAIMS = { issuer: 'royal', audience: 'royal-api' };
+const JWT_VERIFY_OPTS = { ...JWT_CLAIMS, algorithms: ['HS256'] };
 
 function signAccess(user) {
-  return jwt.sign({ sub: user.id, role: user.role, type: 'access' }, cfg.jwtSecret, { ...JWT_OPTS, expiresIn: cfg.accessTtl });
+  return jwt.sign({ sub: user.id, role: user.role, type: 'access' }, cfg.jwtSecret, { ...JWT_CLAIMS, expiresIn: cfg.accessTtl });
 }
 function signRefresh(user) {
-  return jwt.sign({ sub: user.id, type: 'refresh', jti: crypto.randomUUID() }, cfg.jwtSecret, { ...JWT_OPTS, expiresIn: `${cfg.refreshDays}d` });
+  return jwt.sign({ sub: user.id, type: 'refresh', jti: crypto.randomUUID() }, cfg.jwtSecret, { ...JWT_CLAIMS, expiresIn: `${cfg.refreshDays}d` });
 }
 function verifyToken(token, expectedType) {
-  const payload = jwt.verify(token, cfg.jwtSecret, JWT_OPTS);
+  const payload = jwt.verify(token, cfg.jwtSecret, JWT_VERIFY_OPTS);
   if (payload.type !== expectedType) throw new Error('TOKEN_TYPE_INVALID');
   return payload;
 }
