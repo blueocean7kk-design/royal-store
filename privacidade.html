@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; img-src 'self' https://shared.akamai.steamstatic.com data:; font-src 'self' https://fonts.gstatic.com; style-src 'self' https://fonts.googleapis.com; script-src 'self'; connect-src 'self'; worker-src 'none'; upgrade-insecure-requests">
+  <meta name="description" content="Política de Privacidade da Royal — como coletamos, usamos e protegemos seus dados (LGPD).">
+  <title>Privacidade — Royal</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Kanit:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="page-bg">
+    <span class="orb orb-a"></span>
+    <span class="orb orb-b"></span>
+    <span class="noise"></span>
+  </div>
+
+  <header id="navbar">
+    <div class="container">
+      <nav class="nav">
+        <a href="index.html" class="brand" aria-label="Royal - Início">
+          <span class="logo">R</span>
+          <span class="brand-info"><span class="store-name">Royal</span></span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="legal container">
+    <div class="legal-card">
+      <h1>Política de <span>Privacidade</span></h1>
+      <p class="lede">Última atualização: 19/12/2026 · Compliance com a Lei nº 13.709/2018 (LGPD).</p>
+
+      <p>A Royal ("nós") é especializada na venda de jogos Steam. Esta política explica quais dados pessoais coletamos, por quê, por quanto tempo e quais direitos você possui. Ao usar a loja, você concorda com esta política.</p>
+
+      <h2>1. Dados que coletamos</h2>
+      <ul>
+        <li><strong>Cadastro:</strong> nome, e-mail e hash da senha (Argon2id — nunca armazenamos a senha em texto puro).</li>
+        <li><strong>Pedidos:</strong> itens comprados, valor, status e data.</li>
+        <li><strong>Segurança:</strong> endereço IP, user-agent, registros de acesso e tentativas de login.</li>
+        <li><strong>Pagamento:</strong> dados tratados pelo provedor de pagamento; a Royal não armazena número de cartão.</li>
+        <li><strong>Cookies:</strong> sessão, token CSRF e preferências — todos com atributos HttpOnly, Secure e SameSite.</li>
+      </ul>
+
+      <h2>2. Finalidade e base legal</h2>
+      <p>Usamos seus dados para (a) executar o contrato de compra e entregar os jogos (art. 7º, V da LGPD); (b) cumprir obrigações legais e fiscais (art. 7º, II); (c) proteger a conta contra fraudes e acessos não autorizados (legítimo interesse, art. 7º, IX); e (d) responder solicitações de suporte.</p>
+
+      <h2>3. Compartilhamento</h2>
+      <p>Não vendemos dados pessoais. Compartilhamos apenas com provedores necessários à operação: processador de pagamentos, serviço de e-mail, hospedagem e CDN — sempre com cláusulas de confidencialidade e finalidades delimitadas.</p>
+
+      <h2>4. Retenção</h2>
+      <ul>
+        <li>Dados de conta: enquanto a conta estiver ativa.</li>
+        <li>Registros de pedidos: pelo prazo fiscal aplicável (geralmente 5 anos).</li>
+        <li>Logs de segurança: até 180 dias.</li>
+        <li>Tokens de redefinição de senha: 15 minutos.</li>
+      </ul>
+
+      <h2>5. Seus direitos</h2>
+      <p>Você pode solicitar confirmação da existência de tratamento, acesso, correção, anonimização, bloqueio, exclusão, portabilidade e informações sobre compartilhamentos. Para exercer qualquer direito, entre em contato pelo e-mail de privacidade informado na seção 9. Responderemos no prazo legal.</p>
+
+      <h2>6. Segurança</h2>
+      <p>Adotamos medidas técnicas e administrativas: HTTPS/TLS, CSP e cabeçalhos de segurança, senhas com Argon2id, autenticação em dois fatores, limites de tentativas, rate limiting, controle de acesso por perfil, criptografia de backups, auditoria de ações e monitoramento contínuo. Detalhes no documento `SECURITY.md` do repositório.</p>
+
+      <h2>7. Cookies</h2>
+      <p>Utilizamos cookies estritamente necessários (sessão, CSRF e segurança). Não usamos cookies de publicidade ou rastreamento de terceiros nesta loja.</p>
+
+      <h2>8. Transferência internacional</h2>
+      <p>Serviços de infraestrutura e pagamento podem operar fora do Brasil. Nesses casos, exigimos garantias contratuais adequadas de proteção, conforme art. 33 da LGPD.</p>
+
+      <h2>9. Contato e Encargado (DPO)</h2>
+      <p>Para dúvidas, solicitações de titular ou incidentes de segurança: <strong>privacidade@royal.example</strong>. Substitua pelo endereço real antes de publicar.</p>
+
+      <h2>10. Alterações</h2>
+      <p>Esta política pode ser atualizada. A data de última revisão está sempre no topo desta página.</p>
+
+      <p class="back-link"><a class="inline" href="index.html">← Voltar para a loja</a></p>
+    </div>
+  </main>
+</body>
+</html>

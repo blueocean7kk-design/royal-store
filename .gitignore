@@ -1,0 +1,39 @@
+# =========================================================
+# NUNCA versionar segredos, dados ou artefatos locais
+# =========================================================
+
+# Ambiente
+.env
+.env.*
+!.env.example
+
+# Dependências e dados
+node_modules/
+data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+uploads/
+
+# Logs e relatórios
+*.log
+logs/
+coverage/
+.nyc_output/
+zap-report/
+
+# Build / cache
+dist/
+build/
+.cache/
+*.tsbuildinfo
+
+# Controle de versão e editores
+.git/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ATENÇÃO: NÃO ignorar package-lock.json (item 70 do checklist).
+# O lockfile deve ser versionado para fixar as dependências.

@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; img-src 'self' https://shared.akamai.steamstatic.com data:; font-src 'self' https://fonts.gstatic.com; style-src 'self' https://fonts.googleapis.com; script-src 'self'; connect-src 'self'; worker-src 'none'; upgrade-insecure-requests">
+  <meta name="theme-color" content="#080f1c">
+  <meta name="description" content="Royal — jogos Steam com keys originais, entrega imediata, preços justos e suporte 24 horas.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Royal - Jogos Steam">
+  <meta property="og:site_name" content="Royal">
+  <meta property="og:description" content="Keys Steam originais com entrega imediata e suporte 24 horas.">
+  <title>Royal - Jogos Steam</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+
+<body>
+
+  <div class="page-bg">
+    <span class="orb orb-a"></span>
+    <span class="orb orb-b"></span>
+    <span class="orb orb-c"></span>
+    <span class="noise"></span>
+  </div>
+
+  <!-- LOADER -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-wrap">
+      <div class="loader-glow"></div>
+      <div class="loader-logo">R</div>
+      <div class="loader-line"></div>
+    </div>
+  </div>
+
+  <!-- ANÚNCIO -->
+  <div class="announcement" role="region" aria-label="Anúncio">
+    <div class="announcement-track">
+      <div class="announcement-group">
+        <span class="announcement-item"><span class="online-dot"></span>AGORA ESTAMOS ONLINE 24 HORAS</span>
+        <span class="announcement-sep">◆</span>
+        <span class="announcement-item"><span class="online-dot"></span>KEYS STEAM COM ENTREGA IMEDIATA</span>
+        <span class="announcement-sep">◆</span>
+        <span class="announcement-item"><span class="online-dot"></span>JOGOS ORIGINAIS COM GARANTIA</span>
+        <span class="announcement-sep">◆</span>
+        <span class="announcement-item"><span class="online-dot"></span>MAIS DE 3 ANOS DE CONFIANÇA</span>
+        <span class="announcement-sep">◆</span>
+      </div>
+      <div class="announcement-group" aria-hidden="true">
+        <span class="announcement-item"><span class="online-dot"></span>AGORA ESTAMOS ONLINE 24 HORAS</span>
+        <span class="announcement-sep">◆</span>
+        <span class="announcement-item"><span class="online-dot"></span>KEYS STEAM COM ENTREGA IMEDIATA</span>
+        <span class="announcement-sep">◆</span>
+        <span class="announcement-item"><span class="online-dot"></span>JOGOS ORIGINAIS COM GARANTIA</span>
+        <span class="announcement-sep">◆</span>
+        <span class="announcement-item"><span class="online-dot"></span>MAIS DE 3 ANOS DE CONFIANÇA</span>
+        <span class="announcement-sep">◆</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header id="navbar">
+    <div class="container">
+      <nav class="nav">
+        <a href="#top" class="brand" aria-label="Royal - Início">
+          <span class="logo">R</span>
+          <span class="brand-info">
+            <span class="store-name">Royal</span>
+            <span class="verified" aria-label="Loja verificada"><i data-icon="badge" data-fill="currentColor"></i><span>✓</span></span>
+          </span>
+        </a>
+
+        <div class="menu">
+          <button type="button" class="menu-item search-trigger" data-search-open aria-label="Buscar" title="Buscar"><i data-icon="search"></i></button>
+          <a href="#jogos-steam" class="menu-item" title="Jogos Steam"><i data-icon="steam" data-fill="currentColor"></i><span>Jogos Steam</span></a>
+          <a href="#mais-vendidos" class="menu-item best" title="Mais vendidos"><i data-icon="flame"></i><span>Mais Vendidos</span></a>
+          <a href="#promocoes" class="menu-item" title="Promoções"><i data-icon="tag"></i><span>Promoções</span></a>
+        </div>
+
+        <div class="actions">
+          <a href="#" class="action" title="Entrar"><i data-icon="user"></i><span class="action-text">Entrar</span></a>
+          <button type="button" class="action cart-btn" id="cart-open" title="Carrinho"><i data-icon="cart"></i><span class="action-text">Carrinho</span><span class="cart-badge" id="cart-badge">0</span></button>
+        </div>
+
+        <div class="search-panel" id="desktop-search">
+          <div class="search-box">
+            <i data-icon="search"></i>
+            <input autocomplete="off" class="search-input" id="desktop-search-input" placeholder="Buscar jogo Steam">
+            <div class="search-results" id="desktop-results"></div>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- NAV MOBILE -->
+  <nav class="mobile-nav" aria-label="Menu principal">
+    <a href="#top" class="mobile-item active" aria-label="Início"><i data-icon="home"></i></a>
+    <button type="button" class="mobile-item" id="category-trigger" aria-label="Abrir jogos"><i data-icon="steam" data-fill="currentColor"></i></button>
+    <button type="button" class="mobile-item" data-search-open aria-label="Buscar"><i data-icon="search"></i></button>
+    <a href="#suporte" class="mobile-item" aria-label="Suporte"><i data-icon="headphones"></i></a>
+    <a href="#" class="mobile-item" aria-label="Entrar"><i data-icon="user"></i></a>
+  </nav>
+
+  <!-- MENU DE JOGOS MOBILE -->
+  <div class="category-menu" id="category-menu">
+    <div class="category-head">
+      <div><strong>Jogos Steam</strong><small>Escolha onde deseja ir</small></div>
+      <button type="button" class="category-close" id="category-close" aria-label="Fechar"><i data-icon="x"></i></button>
+    </div>
+    <div class="category-grid">
+      <a href="#jogos-steam" class="category-option"><i data-icon="steam" data-fill="currentColor"></i> Todos os jogos</a>
+      <a href="#mais-vendidos" class="category-option best"><i data-icon="flame"></i> Mais vendidos</a>
+      <a href="#promocoes" class="category-option"><i data-icon="tag"></i> Promoções</a>
+      <a href="#destaques" class="category-option"><i data-icon="star" data-fill="currentColor"></i> Destaques</a>
+    </div>
+  </div>
+
+  <!-- BUSCA MOBILE -->
+  <div class="mobile-search" id="mobile-search">
+    <div class="mobile-search-inner">
+      <i data-icon="search"></i>
+      <input autocomplete="off" class="search-input" id="mobile-search-input" placeholder="Buscar jogo Steam">
+      <div class="search-results" id="mobile-results"></div>
+    </div>
+  </div>
+
+  <!-- CARRINHO -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="drawer" id="drawer" aria-label="Carrinho">
+    <div class="drawer-head">
+      <h4>Carrinho</h4>
+      <button type="button" class="icon-btn" id="cart-close" aria-label="Fechar carrinho"><i data-icon="x"></i></button>
+    </div>
+    <div class="drawer-items" id="drawer-items"></div>
+    <div class="drawer-foot">
+      <div class="total-row"><span>Valor total:</span><span id="cart-total">R$ 0,00</span></div>
+      <button type="button" class="btn-primary" data-checkout>Ir para a compra</button>
+    </div>
+  </aside>
+
+  <!-- CONTEÚDO -->
+  <main id="top">
+    <div class="container main-top">
+
+      <!-- HERO -->
+      <section class="hero" aria-label="Destaques">
+        <div class="hero-container">
+          <div class="hero-glass" aria-hidden="true"></div>
+          <div class="hero-slide active" data-slide="0">
+            <span class="hero-kicker"><i></i> Loja oficial Royal</span>
+            <h1 class="hero-title">Os melhores <em>jogos Steam</em></h1>
+            <p class="hero-sub">Keys originais, entrega imediata, preço justo e suporte 24 horas para você jogar sem preocupação.</p>
+            <a href="#jogos-steam" class="hero-cta">Ver jogos <i data-icon="arrow"></i></a>
+          </div>
+          <div class="hero-slide" data-slide="1">
+            <span class="hero-kicker"><i></i> Promoções</span>
+            <h1 class="hero-title">Preços que <em>valem a jogar</em></h1>
+            <p class="hero-sub">Ofertas em jogos AAA e indies todos os dias. Aproveite antes que a promoção acabe.</p>
+            <a href="#promocoes" class="hero-cta">Ver promoções <i data-icon="arrow"></i></a>
+          </div>
+          <div class="hero-slide" data-slide="2">
+            <span class="hero-kicker"><i></i> Mais vendidos</span>
+            <h1 class="hero-title">Os favoritos dos <em>jogadores</em></h1>
+            <p class="hero-sub">Os jogos mais procurados da loja, com avaliações reais e ativação na hora.</p>
+            <a href="#mais-vendidos" class="hero-cta">Ver mais vendidos <i data-icon="arrow"></i></a>
+          </div>
+        </div>
+        <button type="button" class="hero-arrow prev" id="hero-prev" aria-label="Banner anterior"><i data-icon="chevron-left"></i></button>
+        <button type="button" class="hero-arrow next" id="hero-next" aria-label="Próximo banner"><i data-icon="chevron-right"></i></button>
+        <div class="hero-dots" id="hero-dots">
+          <button type="button" class="hero-dot active" aria-label="Banner 1"><span></span></button>
+          <button type="button" class="hero-dot" aria-label="Banner 2"><span></span></button>
+          <button type="button" class="hero-dot" aria-label="Banner 3"><span></span></button>
+        </div>
+      </section>
+
+      <a href="#destaques" class="scroll-hint"><span>Role para explorar</span><i data-icon="chevron-down"></i></a>
+
+      <!-- DESTAQUES -->
+      <section class="featured" id="destaques" aria-labelledby="featured-title">
+        <h2 class="featured-title" id="featured-title">Destaques</h2>
+        <p class="featured-sub"><strong>5 Jogos</strong> em Destaque da Loja</p>
+        <p class="hint">Deslize para ver mais <span aria-hidden="true">→</span></p>
+        <div class="featured-grid" id="featured-grid"></div>
+      </section>
+
+      <!-- LOJA -->
+      <section class="store" id="store">
+        <div id="store-categories"></div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer id="suporte">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <div class="logo">R</div>
+          <p>Há mais de 3 anos, a Royal é especializada em jogos Steam, oferecendo keys originais, entrega imediata e uma experiência confiável para todos os jogadores.</p>
+        </div>
+        <div class="footer-col"><h4>Loja</h4><a href="#jogos-steam">Jogos Steam</a><a href="#mais-vendidos">Mais Vendidos</a><a href="#promocoes">Promoções</a><a href="#destaques">Destaques</a></div>
+        <div class="footer-col"><h4>Ajuda</h4><a href="#">Central de ajuda</a><a href="#">Como comprar</a><a href="#">Entrega e ativação</a><a href="#">Fale conosco</a></div>
+        <div class="footer-col"><h4>Institucional</h4><a href="#">Sobre a Royal</a><a href="#">Termos e condições</a><a href="privacidade.html">Política de privacidade</a><a href="#">Blog</a></div>
+      </div>
+      <div class="footer-bottom">
+        <p>Copyright © 2026 - Royal. Todos os direitos reservados.</p>
+        <div><a href="#">Blog</a><a href="#">Termos e condições</a><a href="privacidade.html">Política de privacidade</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast"><i data-icon="check-circle"></i><span id="toast-text">Adicionado ao carrinho!</span></div>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
