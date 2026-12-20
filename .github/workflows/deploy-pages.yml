@@ -18,7 +18,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # Publica SOMENTE os arquivos estáticos — nunca backend/, .env, scripts/ ou docs internas.
       - name: Preparar site estático
